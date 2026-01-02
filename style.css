@@ -1,0 +1,93 @@
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(to bottom, #6dd5fa, #bfe9ff);
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    min-height:100vh;
+
+}
+#todoApp {
+    width: 400px;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+#todoApp h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#todoInput {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+#addBtn {
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#addBtn:hover {
+    background-color: #555;
+}
+
+#todoContainer div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #e9ecef;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+}
+
+#todoContainer div span {
+    flex: 1;
+}
+
+#todoContainer div button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+#todoContainer div button:hover {
+    opacity: 0.8;
+}
+
+#todoContainer div button.deleteBtn {
+    background-color: #dc3545;
+    color: white;
+}
+
+#todoContainer div button.editBtn {
+    background-color: #007bff;
+    color: white;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+
+
+
+
+
+
+
